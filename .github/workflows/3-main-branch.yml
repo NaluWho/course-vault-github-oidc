@@ -69,7 +69,6 @@ jobs:
             "user_claim": "actor",
             "bound_claims": {
 
-              # Fill in missing "sub" claim
               "sub": "repo:NaluWho/course-vault-github-oidc:ref:refs/heads/main"
 
             },
